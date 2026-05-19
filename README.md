@@ -1,3 +1,4 @@
 # User Management Project
 
-![ISTAD Icon](https://www.cstad.edu.kh/icon.png?ff407d7ec1c2072a "ISTAD Icon")
+<img src="https://www.cstad.edu.kh/icon.png" alt="ISTAD Icon" width="200" height="200">
+
